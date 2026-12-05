@@ -1,2 +1,1 @@
- 
-export const makeNegative = (num: number): number => num < 0 ? num : -num;
+export const makeNegative = (n: number): number => n <= 0 ? n : -n;
